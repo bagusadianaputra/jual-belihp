@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Cari HP second berkualitas dari penjual terpercaya di Kalirejo. Bisa COD, cek barang langsung, dan transaksi lebih nyaman."
+    />
+    <meta name="theme-color" content="#f8f8f5" />
+    <title>Kalirejo Phone Market — HP Second Pilihan Warga</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      <div class="container announcement__inner">
+        <p><span class="announcement__spark">✳</span> Marketplace HP second khusus warga Kalirejo</p>
+        <a href="#cara-aman">Belanja lebih aman <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header__main">
+        <a class="brand" href="#" aria-label="Kalirejo Phone Market, beranda">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 42 42" fill="none">
+              <rect x="7" y="4" width="21" height="34" rx="6" fill="currentColor" />
+              <rect x="14" y="8" width="21" height="30" rx="6" fill="#F5A623" stroke="#fff" stroke-width="2.5" />
+              <path d="M21 13h7M21 18h7M21 23h4" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+              <circle cx="24.5" cy="33" r="1.5" fill="#fff" />
+            </svg>
+          </span>
+          <span class="brand__text">kalirejo<span>phone market</span></span>
+        </a>
+
+        <form class="search" id="search-form" role="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
+          <input id="search-input" type="search" placeholder="Cari iPhone, Samsung, atau lainnya..." aria-label="Cari produk" />
+          <button type="submit">Cari</button>
+        </form>
+
+        <div class="header__actions">
+          <button class="icon-button favorite-link" id="show-favorites" aria-label="Lihat produk favorit" title="Favorit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.7c0 5.2-8.8 10-8.8 10S3.2 13.9 3.2 8.7a4.7 4.7 0 0 1 8.8-2.3 4.7 4.7 0 0 1 8.8 2.3Z"></path></svg>
+            <span class="favorite-count" id="favorite-count">0</span>
+          </button>
+          <a class="sell-button" href="#jual">+ Jual HP</a>
+        </div>
+      </div>
+      <nav class="container category-nav" aria-label="Navigasi kategori">
+        <a class="nav-link is-active" href="#produk">Semua HP</a>
+        <a class="nav-link" href="#produk" data-nav-category="iPhone">iPhone</a>
+        <a class="nav-link" href="#produk" data-nav-category="Samsung">Samsung</a>
+        <a class="nav-link" href="#produk" data-nav-category="Xiaomi">Xiaomi</a>
+        <a class="nav-link" href="#produk" data-nav-category="OPPO">OPPO</a>
+        <a class="nav-link" href="#produk" data-nav-category="Vivo">Vivo</a>
+        <a class="nav-link" href="#produk" data-nav-category="Realme">Realme</a>
+        <a class="nav-link" href="#produk" data-nav-category="Infinix">Infinix</a>
+        <a class="nav-link nav-link--muted" href="#cara-aman">Tips transaksi aman <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="container hero">
+        <div class="hero__copy">
+          <div class="eyebrow"><span class="eyebrow__dot"></span> DARI WARGA, UNTUK WARGA</div>
+          <h1>HP keren, harga<br />lebih <span>dekat.</span></h1>
+          <p>Temukan HP second berkualitas dari penjual sekitar Kalirejo. Bisa janjian, cek barang langsung, baru deal.</p>
+          <div class="hero__buttons">
+            <a class="button button--primary" href="#produk">Jelajahi HP <span aria-hidden="true">↗</span></a>
+            <a class="button button--quiet" href="#cara-aman"><span class="play-icon">▶</span> Cara belanja aman</a>
+          </div>
+          <div class="hero__proof">
+            <div class="avatar-stack" aria-hidden="true">
+              <span>R</span><span>A</span><span>D</span><span>+</span>
+            </div>
+            <div><strong>Warga Kalirejo</strong><small>mulai cari HP di sini</small></div>
+            <span class="proof-divider"></span>
+            <div class="proof-rating"><span>★</span><strong>COD lokal</strong><small>cek dulu, baru deal</small></div>
+          </div>
+        </div>
+        <div class="hero__visual" aria-label="Pilihan smartphone second">
+          <div class="hero__blob"></div>
+          <div class="hero__spark hero__spark--one">✳</div>
+          <div class="hero__spark hero__spark--two">✦</div>
+          <div class="hero-phone hero-phone--back">
+            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=700&q=85" alt="Smartphone dengan layar penuh" />
+          </div>
+          <div class="hero-phone hero-phone--front">
+            <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=700&q=85" alt="Smartphone dengan kamera belakang" />
+          </div>
+          <div class="hero-note"><span class="hero-note__icon">✓</span><span><strong>Sudah dicek</strong><small>oleh pemiliknya</small></span></div>
+          <div class="hero-tag"><span>📍</span> Dekat dari kamu</div>
+        </div>
+      </section>
+
+      <section class="container benefit-strip" id="cara-aman" aria-label="Keuntungan belanja">
+        <article class="benefit">
+          <span class="benefit__icon benefit__icon--green">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 19 6v5c0 4.5-3 7.5-7 10-4-2.5-7-5.5-7-10V6l7-3Z"></path><path d="m9 12 2 2 4-4"></path></svg>
+          </span>
+          <div><strong>Ketemu langsung</strong><p>COD di sekitar Kalirejo</p></div>
+        </article>
+        <article class="benefit">
+          <span class="benefit__icon benefit__icon--yellow">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M17 7.5c0-1.7-2.2-3-5-3s-5 1.3-5 3 2.2 3 5 3 5 1.3 5 3-2.2 3-5 3-5-1.3-5-3"></path></svg>
+          </span>
+          <div><strong>Harga transparan</strong><p>Langsung dari penjual</p></div>
+        </article>
+        <article class="benefit">
+          <span class="benefit__icon benefit__icon--pink">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.7c0 5.2-8.8 10-8.8 10S3.2 13.9 3.2 8.7a4.7 4.7 0 0 1 8.8-2.3 4.7 4.7 0 0 1 8.8 2.3Z"></path></svg>
+          </span>
+          <div><strong>Jual gampang</strong><p>HP lama jadi cuan</p></div>
+        </article>
+        <a class="benefit benefit--cta" href="#jual">
+          <span class="benefit__icon benefit__icon--blue">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+          </span>
+          <div><strong>Punya HP nganggur?</strong><p>Pasang iklan gratis <span>→</span></p></div>
+        </a>
+      </section>
+
+      <section class="container marketplace" id="produk">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow__dot"></span> PILIHAN BUAT KAMU</div>
+            <h2>HP yang lagi <span>dicari</span></h2>
+            <p class="section-subtitle">20 contoh pilihan HP untuk warga Kalirejo.</p>
+          </div>
+          <label class="sort-control">Urutkan:
+            <select id="sort-select" aria-label="Urutkan produk">
+              <option value="featured">Paling relevan</option>
+              <option value="price-low">Harga terendah</option>
+              <option value="price-high">Harga tertinggi</option>
+              <option value="newest">Terbaru</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="marketplace__layout">
+          <aside class="filters" aria-label="Filter produk">
+            <div class="filters__top"><strong>Filter HP</strong><button id="clear-filters" type="button">Reset</button></div>
+            <div class="filter-group">
+              <h3>Brand</h3>
+              <label class="check-option"><input type="checkbox" name="brand" value="iPhone" /><span>iPhone</span><small>Apple</small></label>
+              <label class="check-option"><input type="checkbox" name="brand" value="Samsung" /><span>Samsung</span><small>Galaxy</small></label>
+              <label class="check-option"><input type="checkbox" name="brand" value="Xiaomi" /><span>Xiaomi</span><small>Redmi</small></label>
+              <label class="check-option"><input type="checkbox" name="brand" value="OPPO" /><span>OPPO</span><small>Reno</small></label>
+              <label class="check-option"><input type="checkbox" name="brand" value="Vivo" /><span>Vivo</span><small>Y Series</small></label>
+              <label class="check-option"><input type="checkbox" name="brand" value="Realme" /><span>Realme</span></label>
+              <label class="check-option"><input type="checkbox" name="brand" value="Infinix" /><span>Infinix</span></label>
+            </div>
+            <div class="filter-group">
+              <h3>Kondisi</h3>
+              <label class="check-option"><input type="checkbox" name="condition" value="Mulus" /><span>Mulus</span></label>
+              <label class="check-option"><input type="checkbox" name="condition" value="Bekas" /><span>Bekas terawat</span></label>
+            </div>
+            <div class="filter-group filter-group--price">
+              <h3>Rentang harga</h3>
+              <div class="price-fields">
+                <label><span>Min</span><input id="min-price" inputmode="numeric" placeholder="Rp 0" /></label>
+                <span class="price-dash">–</span>
+                <label><span>Max</span><input id="max-price" inputmode="numeric" placeholder="Rp 20 jt" /></label>
+              </div>
+              <button class="price-apply" id="apply-price" type="button">Terapkan harga</button>
+            </div>
+            <div class="filter-tip"><span>💡</span><p><strong>Tips:</strong> selalu cek kondisi HP dan IMEI sebelum transaksi.</p></div>
+          </aside>
+
+          <div class="listing-area">
+            <div class="category-chips" aria-label="Pilih kategori">
+              <button class="chip is-active" type="button" data-category="Semua">✳ Semua HP</button>
+              <button class="chip" type="button" data-category="iPhone">🍎 iPhone</button>
+              <button class="chip" type="button" data-category="Samsung">📱 Samsung</button>
+              <button class="chip" type="button" data-category="Xiaomi">⚡ Xiaomi</button>
+              <button class="chip" type="button" data-category="OPPO">💚 OPPO</button>
+              <button class="chip" type="button" data-category="Vivo">💙 Vivo</button>
+              <button class="chip" type="button" data-category="Realme">🟡 Realme</button>
+              <button class="chip" type="button" data-category="Infinix">🟣 Infinix</button>
+            </div>
+            <div class="results-line"><span id="results-count">Menampilkan pilihan untukmu</span><span class="local-badge"><span></span> Kalirejo & sekitar</span></div>
+            <p class="catalog-note">Katalog ini berisi data dan foto contoh. Harga, stok, kondisi, serta lokasi penjual perlu dikonfirmasi sebelum transaksi.</p>
+            <div class="product-grid" id="product-grid" aria-live="polite"></div>
+            <div class="empty-state" id="empty-state" hidden>
+              <span>🔎</span><h3>Belum ada HP yang cocok</h3><p>Coba ubah kata kunci atau filter pencarianmu.</p>
+              <button class="button button--primary" id="empty-reset" type="button">Reset pencarian</button>
+            </div>
+            <button class="load-more" id="load-more" type="button">Lihat pilihan lainnya <span>↓</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="container seller-banner" id="jual">
+        <div class="seller-banner__decoration" aria-hidden="true">✳</div>
+        <div>
+          <span class="seller-banner__eyebrow">JADI PENJUAL LOKAL</span>
+          <h2>HP lama kamu bisa<br />jadi HP baru orang lain.</h2>
+          <p>Pasang iklan gratis, ngobrol langsung dengan pembeli, dan atur COD sesukamu.</p>
+          <a href="https://wa.me/?text=Halo%2C%20saya%20mau%20pasang%20iklan%20HP%20di%20Kalirejo%20Phone%20Market." target="_blank" rel="noopener noreferrer" class="button button--light">Mulai jual HP <span>↗</span></a>
+        </div>
+        <div class="seller-banner__phone" aria-hidden="true">
+          <div class="seller-phone">
+            <span class="seller-phone__camera"></span>
+            <span class="seller-phone__shine"></span>
+          </div>
+          <div class="seller-banner__coin">Rp</div>
+          <span class="seller-banner__star">✦</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__main">
+        <a class="brand brand--footer" href="#">
+          <span class="brand__mark" aria-hidden="true">✳</span>
+          <span class="brand__text">kalirejo<span>phone market</span></span>
+        </a>
+        <p>Tempat warga Kalirejo cari HP second dengan lebih nyaman.</p>
+        <div class="footer__links"><a href="#cara-aman">Tips transaksi</a><a href="#jual">Jual HP</a><a href="#produk">Cari HP</a></div>
+      </div>
+      <div class="container footer__bottom"><span>© 2026 Kalirejo Phone Market</span><span>Dibuat untuk warga Kalirejo, Lampung Tengah <span class="footer-heart">♥</span></span></div>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
